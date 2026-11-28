@@ -1,0 +1,37 @@
+appId: com.ranchero.NetNewsWire.Windows
+productName: NetNewsWire
+copyright: Copyright © 2002-2026 Brent Simmons & NetNewsWire for Windows Contributors
+directories:
+  buildResources: resources
+  output: dist
+files:
+  - "out/**/*"
+  - "package.json"
+  - "!node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}"
+  - "!node_modules/*/{test,__tests__,tests,powered-test,example,examples}"
+extraResources:
+  - from: resources
+    to: resources
+    filter:
+      - "**/*"
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  icon: resources/icon.ico
+  artifactName: "NetNewsWire-${version}-win-${arch}-${ext}.${ext}"
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  perMachine: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: NetNewsWire
+  artifactName: "NetNewsWire-Setup-${version}-x64.${ext}"
+portable:
+  artifactName: "NetNewsWire-Portable-${version}-x64.${ext}"
+npmRebuild: false

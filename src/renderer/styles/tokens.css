@@ -1,0 +1,149 @@
+/* Exact NetNewsWire 7.3 macOS Color Palette & Typography Tokens */
+:root {
+  --font-sans: 'Segoe UI Variable Text', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Microsoft YaHei UI', system-ui, sans-serif;
+  --font-mono: 'Cascadia Code', 'Consolas', ui-monospace, Menlo, monospace;
+
+  /* Official NetNewsWire Accent & Star colors (from Assets.xcassets) */
+  --nnw-accent: #086AEE;
+  --nnw-accent-hover: #0659CC;
+  --nnw-accent-soft: rgba(8, 106, 238, 0.13);
+  --nnw-accent-selection: #086AEE;
+  --nnw-accent-selection-unfocused: rgba(0, 0, 0, 0.08);
+  --nnw-star: #EBA100;
+
+  /* Surfaces (Light Mode - macOS NetNewsWire 7.3 refined) */
+  --bg-window: #F5F5F7;
+  --bg-menubar: #ECECEE;
+  --bg-toolbar: #F6F6F8;
+  --bg-sidebar: #F1F2F5;
+  --bg-timeline: #FFFFFF;
+  --bg-detail: #FFFFFF;
+  --bg-statusbar: #F3F3F5;
+  --bg-elevated: #FFFFFF;
+  --bg-input: #FFFFFF;
+  --bg-button: #FFFFFF;
+  --bg-button-hover: rgba(0, 0, 0, 0.055);
+  --bg-button-active: rgba(0, 0, 0, 0.1);
+  --bg-row-hover: rgba(0, 0, 0, 0.04);
+  --bg-pill-unread: rgba(0, 0, 0, 0.45);
+  --text-pill-unread: rgba(255, 255, 255, 0.94);
+
+  /* Text */
+  --text-primary: #1D1D1F;
+  --text-secondary: #636366;
+  --text-tertiary: #8E8E93;
+  --text-on-accent: #FFFFFF;
+  --text-section: #6E6E73;
+
+  /* Borders & Dividers */
+  --border-hairline: rgba(0, 0, 0, 0.11);
+  --border-subtle: rgba(0, 0, 0, 0.07);
+  --border-control: rgba(0, 0, 0, 0.16);
+  --border-focus: rgba(8, 106, 238, 0.55);
+
+  /* Shadows */
+  --shadow-menu: 0 8px 26px rgba(0, 0, 0, 0.16), 0 1px 4px rgba(0, 0, 0, 0.1);
+  --shadow-modal: 0 20px 52px rgba(0, 0, 0, 0.24), 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  /* Link Overlay */
+  --bg-link-overlay: rgba(242, 242, 247, 0.94);
+
+  /* Status colors */
+  --color-danger: #D93025;
+  --color-success: #1E8E3E;
+  --color-warning: #E37400;
+}
+
+[data-theme='dark'] {
+  --nnw-accent: #5E9EF4;
+  --nnw-accent-hover: #7AB1F8;
+  --nnw-accent-soft: rgba(94, 158, 244, 0.18);
+  --nnw-accent-selection: #296CD8;
+  --nnw-accent-selection-unfocused: rgba(255, 255, 255, 0.11);
+  --nnw-star: #F9C634;
+
+  --bg-window: #1E1E20;
+  --bg-menubar: #262628;
+  --bg-toolbar: #2A2A2D;
+  --bg-sidebar: #232426;
+  --bg-timeline: #1E1E1E;
+  --bg-detail: #1E1E1E;
+  --bg-statusbar: #252527;
+  --bg-elevated: #2C2C2F;
+  --bg-input: #1B1B1D;
+  --bg-button: #333336;
+  --bg-button-hover: rgba(255, 255, 255, 0.08);
+  --bg-button-active: rgba(255, 255, 255, 0.14);
+  --bg-row-hover: rgba(255, 255, 255, 0.05);
+  --bg-pill-unread: rgba(255, 255, 255, 0.24);
+  --text-pill-unread: rgba(255, 255, 255, 0.92);
+
+  --text-primary: #EAEAEB;
+  --text-secondary: #A1A1A6;
+  --text-tertiary: #76767B;
+  --text-on-accent: #FFFFFF;
+  --text-section: #8E8E93;
+
+  --border-hairline: rgba(255, 255, 255, 0.11);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+  --border-control: rgba(255, 255, 255, 0.18);
+  --border-focus: rgba(94, 158, 244, 0.65);
+
+  --shadow-menu: 0 10px 30px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  --shadow-modal: 0 24px 60px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.08);
+
+  --bg-link-overlay: rgba(40, 40, 44, 0.94);
+
+  --color-danger: #F87171;
+  --color-success: #4ADE80;
+  --color-warning: #FBBF24;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  color: var(--text-primary);
+  background: var(--bg-window);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+/* Refined macOS-style scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.32);
+  border-radius: 4px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 128, 128, 0.55);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+input, select, textarea, button {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+.grayscale-icons img.feed-icon-img,
+.grayscale-icons .sidebar-symbol {
+  filter: grayscale(100%);
+}
